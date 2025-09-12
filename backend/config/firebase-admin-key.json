@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "keraroutes",
+  "private_key_id": "409f0a1e42f15ad53f28c24e4f4a0973d1d751bf",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC+ksmSgatZh0pm\n46BCn9Inc1gmiVRSWdP0av1aWayNbp48cUR4AWp1tH1dLz2YfzcK8tmQenJbjcr/\nlT9jBZPgfYem+y2RLIqR75lTalCUORGtnvRKRkrU70P+84DLnc2/LY/FotH4+I7n\nlVAkl7pGkId4XyUQ4SC993RyA67BSs5OiEzYm8YjmHUbtw83COi7bmnGZs3fHmYd\nQ5jeVVL6Ju8i8kWiXwe0Y3XGEcNQGmnNvbTzdmxx3mBF7r9OWIbCbl+9zMZEHoi1\n71yg5GlBOY3U4fwghcRyLCFa2c3f6RnZidfamYUF9YEE8jD96kIHE5CeRt2y8ThR\njs+EMal7AgMBAAECggEACb+Ba94rir25+qkle/L0sX7ooR2aM676AaeG94J2kJkT\n1mlznddyTIk9QzFIHpvqdio1vC2yc5twdeiULV3OLCGceQtutio6/+8FGHhSNqeN\n3D2XjZF3gQyog9fANh1UaZu/hG9pLsNfSY16MLAwLGB20k68Z/CHSu0a+dZu/HhF\nhicFB5hPxrA3ib1H8r6V0tPP5HWziGzEvmxQwS8hPAZyK5TuayQuEK9EGVwkUqAL\ne4BIEw9XDZ/LIzuZs2MvpHr/g2JWUzDu5qVtCY0lndTud3/hRiMByUg7oR1eo0sK\n2XrQrZlobmcsi8AdKkGPGKSPCdfVVzggpWiffk5hCQKBgQDxGLyWF/mKGeIafVt6\nX3zx6nHVuSCMp92Xh5xm7tBixlhFIGk9C6AE2o1Ln5edwLVj3tptesflODWkiBIp\nTwG2tEsmtaO2+YN3mbsZoQ3svw4F3mGhod15JjFdSgCu0TLkbHlEZotr0wMtt/UG\nj46zlARmDT9nCWHWK1paZMa2eQKBgQDKWoocErVMLIkXE5+EYCl6XsWONFQGJSeI\nSnGgWj3BsQxUXxzwLUkYPlyZhQ163tr6Ch9bly5XEmdYMn3j4i0XiyMb1MFDWP0R\nN/npgDGzImOHr4QezmRdgsM/TvTMvvb8fHpeSV4qUb6PpofQUIEplfYyOdB1bcib\nUEzHnj1ykwKBgQC1ofopZWR0my1Q4ZHyLk/1/LbH2ZFhBfIV/29fyJirYVwMr+84\nszJZlcEO8OuLSCwfUjvicLZ5xI/9JRnxjvjuiQN45SyyY2Wcy+89zqyr5/+Lgk6x\nMz2j0Jct/dtn2Gjr16DAXDS7BZyGa+kniS1rsp5ht6dFW7ceX0jRgsyFmQKBgQC9\nz84LZVUg3gm+Vs7kGlvuCKYhrV4/4WxCwSnys5OIc+5P2mRHuwL8tcqgyxkI77DS\nqNofTSHP1ViRd9N1Br0rf31wZtLevMOt+ib37CMymIhqR66UQyAMQ1OouASTZnJC\nBvW2KfYllkY9c4WkV0/BVYT6Ohcbf96UKe/Ls9iJ9wKBgF+2dC+LQd0XIUHzE4o1\nFafF8cz55nnZXzO85qWdGzGhkt4PjYTpuu+ujaFkw4LA3AyW/DkqtaTJHF+rgnly\n2eYRlx8+QCyqpzIh7uXnBnYLtQR+JjWWMss9ocpkYNHSbdh+uHTK7JDk0gCKcbgQ\nhsXa3wDQvk63u/vuUsFTL4V1\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@keraroutes.iam.gserviceaccount.com",
+  "client_id": "109982356474103553711",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40keraroutes.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "545331777784",
+    "project_id": "keraroutes",
+    "storage_bucket": "keraroutes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545331777784:android:6cb783e24676d79c9e6b0d",
+        "android_client_info": {
+          "package_name": "com.natpac.keraroutes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhs4hPj9F2sq-0MFSs2bN8Vf2v2X9BxHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545331777784:android:689584eecf4af2619e6b0d",
+        "android_client_info": {
+          "package_name": "com.natpac.smarttransport.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhs4hPj9F2sq-0MFSs2bN8Vf2v2X9BxHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
